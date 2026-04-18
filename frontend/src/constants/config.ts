@@ -1,0 +1,11 @@
+export const APP_NAME = 'KLP Computer';
+export const VERSION = '1.0.0';
+export const DEFAULT_LOCALE = 'en';
+export const SUPPORTED_LOCALES = ['en', 'km'] as const;
+export const CURRENCY = 'USD';
+export const CURRENCY_KHR = 'KHR';
+export const ITEMS_PER_PAGE = 20;
+export const IMAGE_QUALITY = 0.8;
+export const MAX_CART_QUANTITY = 99;
+export const OTP_LENGTH = 6;
+export const DEBOUNCE_DELAY = 500;
